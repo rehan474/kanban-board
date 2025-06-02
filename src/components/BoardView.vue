@@ -66,7 +66,6 @@ const columns = computed(() => board.value?.columns || [])
 const showTaskModal = ref(false)
 const showColumnModal = ref(false)
 
-// ADD THIS HELPER FUNCTION
 const completedSubtasks = (task) => {
   return task.subtasks.filter(st => st.completed).length
 }

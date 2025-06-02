@@ -70,15 +70,13 @@ const task = ref({
   title: '',
   description: '',
   subtasks: [],
-  status: '' // Initialize as empty string
+  status: '' 
 })
 
-// Properly compute columns for current board
 const currentBoardColumns = computed(() => {
   return props.columns || []
 })
 
-// Reset form when modal opens and set initial status
 watch(() => props.show, (show) => {
   if (show) {
     task.value = {

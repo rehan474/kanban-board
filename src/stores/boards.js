@@ -78,7 +78,7 @@ export const useBoardsStore = defineStore('boards', () => {
       const existingColumnIds = board.columns.map(c => c.id)
       const nextColumnId = existingColumnIds.length
         ? Math.max(...existingColumnIds) + 1
-        : boardId * 100 + 1 // Fallback: keep column ID unique per board
+        : boardId * 100 + 1 
 
       board.columns.push({
         id: nextColumnId,
